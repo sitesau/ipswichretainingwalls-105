@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1196,
+  "structure": "umbrella",
+  "slug": "ipswichretainingwalls-105",
+  "project": "retaining-wall-builders-ipswich-glossary-62da860498c75b95266b9c",
+  "parent_t1_ref": "ipswichretainingwalls-152",
+  "node_role": "feeder",
+  "money_target": "ipswichretainingwalls.com",
+  "primary_kw": "retaining wall builders ipswich glossary",
+  "intended_url": "https://aumedia.neocities.org/retaining-wall-builders-ipswich-glossary-62da860498c75b95266b9c/",
+  "tier": "T2",
+  "writeback_nonce": "fc46a79df8bc2557",
+  "links": [
+    {
+      "target_url": "http://retaining-wall-builders-ipswich-planning-guide-0e295b712199e543.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "this guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
